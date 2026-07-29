@@ -104,9 +104,9 @@ export const services: Service[] = [
   },
   {
     id: 'blockchain',
-    title: 'Blockchain Node Infrastructure',
+    title: 'OP Stack Networks',
     description:
-      'Deploy and operate validator and RPC nodes with high availability and automated recovery.',
+      'Deploy and operate complete Layer 2 rollup networks with high-availability sequencers, batchers and proposers.',
   },
 ]
 
@@ -146,7 +146,8 @@ export const techBadges: string[] = [
   'Linux',
   'Networking',
   'Cloud Security',
-  'Blockchain Nodes',
+  'OP Stack',
+  'Ethereum',
 ]
 
 export const about = {
