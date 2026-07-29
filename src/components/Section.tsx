@@ -24,9 +24,7 @@ export function Section({
   centered = false,
 }: SectionProps) {
   const headingId = `${id}-heading`
-  const topPadding = compactTop
-    ? 'pt-12 sm:pt-16 md:pt-20'
-    : 'pt-24 sm:pt-32'
+  const topPadding = compactTop ? 'pt-12 sm:pt-16 md:pt-20' : 'pt-24 sm:pt-32'
 
   return (
     <section
