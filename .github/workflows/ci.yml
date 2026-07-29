@@ -1,0 +1,30 @@
+name: CI
+
+# Validates pull requests without touching the Pages environment, so a broken
+# change is caught before it can reach main and deploy.
+on:
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  verify:
+    name: Lint, format and build
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+
+      - uses: actions/setup-node@v7
+        with:
+          node-version: 24
+          cache: npm
+
+      - run: npm ci
+
+      - run: npm run lint
+
+      - run: npm run format:check
+
+      # Also typechecks: the build script runs `tsc -b` before `vite build`.
+      - run: npm run build
