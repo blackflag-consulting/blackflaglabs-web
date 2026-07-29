@@ -34,7 +34,7 @@ export interface NavItem {
  */
 export const site = {
   name: 'Black Flag Labs',
-  legalName: 'Black Flag Labs S.L.',
+  legalName: 'Black Flags Labs S.L.',
   tagline: 'Cloud Infrastructure Consulting',
   description:
     'Black Flag Labs S.L. helps businesses design, build and optimize secure, scalable cloud infrastructure across AWS, Google Cloud and Microsoft Azure.',
@@ -52,8 +52,8 @@ export const navItems: NavItem[] = [
 ]
 
 export const hero = {
-  eyebrow: 'Cloud & DevOps consultancy',
-  headline: 'Cloud Infrastructure & DevOps Consulting',
+  eyebrow: 'Cloud, DevOps & OP Stack networks',
+  headline: 'Cloud Infrastructure & DevOps Engineering',
   subheadline:
     'We help businesses design, build and optimize secure, scalable cloud infrastructure across AWS, Google Cloud and Microsoft Azure.',
   primaryCta: { label: 'Contact Us', href: '#contact' },
@@ -152,7 +152,7 @@ export const techBadges: string[] = [
 
 export const about = {
   title: 'About Black Flag Labs',
-  body: 'Black Flag Labs S.L. is a technology consulting company specializing in cloud infrastructure, DevOps and modern platform engineering. We help organizations build reliable, secure and scalable cloud environments while adopting automation and infrastructure best practices.',
+  body: 'Black Flag Labs is a technology consulting company specializing in cloud infrastructure, DevOps and modern platform engineering. Our work ranges from automating and securing enterprise cloud environments to deploying and operating Layer 2 rollup networks in production.',
 } as const
 
 export const contact = {
