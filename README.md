@@ -33,10 +33,9 @@ src/
   index.css                   Tailwind import, design tokens, base styles
   data/content.ts             all site copy and configuration
   hooks/
-    useReveal.ts              IntersectionObserver-based scroll reveal
     useScrolled.ts            tracks scroll position for the sticky header
   components/
-    Reveal.tsx  Section.tsx   shared layout and animation primitives
+    Section.tsx               shared section layout
     Navbar.tsx  Hero.tsx  Services.tsx  Technologies.tsx
     About.tsx   Contact.tsx   Footer.tsx
     illustrations/            hand-authored SVG hero graphic and backdrop
@@ -118,9 +117,8 @@ project URL.
 
 ## Accessibility and performance notes
 
-- Scroll reveals are skipped entirely for visitors with
-  `prefers-reduced-motion: reduce`, who see content in its final state, and the
-  same media query disables smooth scrolling and transitions.
+- Smooth scrolling and transitions are disabled for visitors with
+  `prefers-reduced-motion: reduce`.
 - The form reports validation errors with `aria-invalid` and `aria-describedby`,
   and announces submission status through a `role="status"` live region.
 - Inter is self-hosted through `@fontsource-variable/inter` and split by script,

@@ -1,7 +1,6 @@
 import { useState } from 'react'
 import type { ChangeEvent, FormEvent } from 'react'
 import { contact, site } from '../data/content'
-import { Reveal } from './Reveal'
 import { Section } from './Section'
 
 type FieldName = 'name' | 'company' | 'email' | 'message'
@@ -140,71 +139,67 @@ export function Contact() {
       centered
     >
       <div className="mx-auto max-w-2xl">
-        <Reveal>
-          <form onSubmit={handleSubmit} noValidate className="grid gap-5">
-            <div className="grid gap-5 sm:grid-cols-2">
-              <Field
-                name="name"
-                label="Name"
-                required
-                autoComplete="name"
-                value={values.name}
-                error={errors.name}
-                onChange={update('name')}
-              />
-              <Field
-                name="company"
-                label="Company"
-                autoComplete="organization"
-                value={values.company}
-                error={errors.company}
-                onChange={update('company')}
-              />
-            </div>
+        <form onSubmit={handleSubmit} noValidate className="grid gap-5">
+          <div className="grid gap-5 sm:grid-cols-2">
             <Field
-              name="email"
-              label="Email"
-              type="email"
+              name="name"
+              label="Name"
               required
-              autoComplete="email"
-              value={values.email}
-              error={errors.email}
-              onChange={update('email')}
+              autoComplete="name"
+              value={values.name}
+              error={errors.name}
+              onChange={update('name')}
             />
             <Field
-              name="message"
-              label="Message"
-              required
-              multiline
-              value={values.message}
-              error={errors.message}
-              onChange={update('message')}
+              name="company"
+              label="Company"
+              autoComplete="organization"
+              value={values.company}
+              error={errors.company}
+              onChange={update('company')}
             />
+          </div>
+          <Field
+            name="email"
+            label="Email"
+            type="email"
+            required
+            autoComplete="email"
+            value={values.email}
+            error={errors.email}
+            onChange={update('email')}
+          />
+          <Field
+            name="message"
+            label="Message"
+            required
+            multiline
+            value={values.message}
+            error={errors.message}
+            onChange={update('message')}
+          />
 
-            <button
-              type="submit"
-              className="bg-accent hover:bg-accent-bright mt-1 w-full rounded-lg px-6 py-3.5 text-sm font-medium text-white shadow-[0_0_40px_-12px_rgba(59,130,246,0.75)] transition-colors sm:w-auto sm:justify-self-start sm:px-8"
-            >
-              {contact.submitLabel}
-            </button>
+          <button
+            type="submit"
+            className="bg-accent hover:bg-accent-bright mt-1 w-full rounded-lg px-6 py-3.5 text-sm font-medium text-white shadow-[0_0_40px_-12px_rgba(59,130,246,0.75)] transition-colors sm:w-auto sm:justify-self-start sm:px-8"
+          >
+            {contact.submitLabel}
+          </button>
 
-            <p role="status" aria-live="polite" className="min-h-5 text-sm">
-              {status}
-            </p>
-          </form>
-        </Reveal>
-
-        <Reveal delay={80}>
-          <p className="border-line mt-10 border-t pt-8 text-center text-sm">
-            Email:{' '}
-            <a
-              href={`mailto:${site.contactEmail}`}
-              className="text-accent-bright rounded-sm font-medium hover:underline"
-            >
-              {site.contactEmail}
-            </a>
+          <p role="status" aria-live="polite" className="min-h-5 text-sm">
+            {status}
           </p>
-        </Reveal>
+        </form>
+
+        <p className="border-line mt-10 border-t pt-8 text-center text-sm">
+          Email:{' '}
+          <a
+            href={`mailto:${site.contactEmail}`}
+            className="text-accent-bright rounded-sm font-medium hover:underline"
+          >
+            {site.contactEmail}
+          </a>
+        </p>
       </div>
     </Section>
   )
