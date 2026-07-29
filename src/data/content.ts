@@ -1,5 +1,12 @@
 export type ServiceId =
-  'architecture' | 'iac' | 'migration' | 'devops' | 'optimization' | 'security'
+  | 'architecture'
+  | 'iac'
+  | 'migration'
+  | 'devops'
+  | 'observability'
+  | 'optimization'
+  | 'security'
+  | 'blockchain'
 
 export type PlatformId = 'aws' | 'gcp' | 'azure'
 
@@ -80,6 +87,12 @@ export const services: Service[] = [
       'Build automated deployment pipelines for faster and safer software delivery.',
   },
   {
+    id: 'observability',
+    title: 'Observability & Monitoring',
+    description:
+      'Gain clear visibility into production with metrics, logs, traces and meaningful alerting.',
+  },
+  {
     id: 'optimization',
     title: 'Cloud Optimization',
     description: 'Improve performance while reducing cloud costs.',
@@ -89,6 +102,12 @@ export const services: Service[] = [
     title: 'Cloud Security',
     description:
       'Implement secure cloud environments following industry standards and best practices.',
+  },
+  {
+    id: 'blockchain',
+    title: 'Blockchain Node Infrastructure',
+    description:
+      'Deploy and operate validator and RPC nodes with high availability and automated recovery.',
   },
 ]
 
@@ -128,6 +147,7 @@ export const techBadges: string[] = [
   'Linux',
   'Networking',
   'Cloud Security',
+  'Blockchain Nodes',
 ]
 
 export const about = {
