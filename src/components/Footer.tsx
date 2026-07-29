@@ -1,13 +1,8 @@
 import { site } from '../data/content'
 import { BrandMark } from './icons/BrandMark'
-import { GitHubIcon, LinkedInIcon } from './icons/SocialIcons'
+import { GitHubIcon } from './icons/SocialIcons'
 
 const socialLinks = [
-  {
-    href: site.social.linkedin,
-    label: `${site.name} on LinkedIn`,
-    Icon: LinkedInIcon,
-  },
   {
     href: site.social.github,
     label: `${site.name} on GitHub`,
