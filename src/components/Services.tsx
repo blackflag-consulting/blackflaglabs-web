@@ -4,7 +4,7 @@ import { ServiceIcon } from './icons/ServiceIcons'
 
 export function Services() {
   return (
-    <Section id="services" title="What We Do">
+    <Section id="services" title="What We Do" compactTop>
       <ul className="grid gap-5 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4">
         {services.map((service) => (
           <li key={service.id}>

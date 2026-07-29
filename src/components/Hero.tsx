@@ -7,12 +7,12 @@ export function Hero() {
     <section
       id="home"
       aria-labelledby="home-heading"
-      className="relative overflow-hidden px-6 pt-32 pb-20 sm:pt-40 sm:pb-28"
+      className="relative overflow-hidden px-6 pt-32 pb-12 sm:pt-40 sm:pb-16 md:pb-20"
     >
       <GridBackdrop glowX="72%" />
 
-      <div className="relative mx-auto grid max-w-6xl items-center gap-16 lg:grid-cols-[1.05fr_0.95fr] lg:gap-12">
-        <div>
+      <div className="relative mx-auto grid max-w-6xl items-center gap-8 md:grid-cols-[1.05fr_0.95fr] md:gap-12">
+        <div className="max-md:order-2">
           <p className="border-line bg-surface/60 text-muted-bright inline-flex items-center gap-2 rounded-full border px-3.5 py-1.5 text-xs font-medium">
             <span className="bg-accent h-1.5 w-1.5 rounded-full" />
             {hero.eyebrow}
@@ -58,7 +58,7 @@ export function Hero() {
           </div>
         </div>
 
-        <div className="mx-auto w-full max-w-md lg:max-w-none">
+        <div className="mx-auto w-full max-w-[220px] sm:max-w-xs max-md:order-1 md:max-w-none">
           <HeroGraphic />
         </div>
       </div>

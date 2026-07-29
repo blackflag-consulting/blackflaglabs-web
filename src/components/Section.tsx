@@ -7,6 +7,8 @@ interface SectionProps {
   description?: string
   children: ReactNode
   className?: string
+  /** Reduces top padding when stacked directly below the hero. */
+  compactTop?: boolean
   /** Centers the heading block, used by the About and Contact sections. */
   centered?: boolean
 }
@@ -18,15 +20,19 @@ export function Section({
   description,
   children,
   className = '',
+  compactTop = false,
   centered = false,
 }: SectionProps) {
   const headingId = `${id}-heading`
+  const topPadding = compactTop
+    ? 'pt-12 sm:pt-16 md:pt-20'
+    : 'pt-24 sm:pt-32'
 
   return (
     <section
       id={id}
       aria-labelledby={headingId}
-      className={`px-6 py-24 sm:py-32 ${className}`}
+      className={`px-6 pb-24 sm:pb-32 ${topPadding} ${className}`}
     >
       <div className="mx-auto max-w-6xl">
         <div className={centered ? 'text-center' : undefined}>
