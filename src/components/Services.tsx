@@ -6,7 +6,7 @@ import { ServiceIcon } from './icons/ServiceIcons'
 export function Services() {
   return (
     <Section id="services" title="What We Do">
-      <ul className="grid gap-5 sm:grid-cols-2 lg:grid-cols-3">
+      <ul className="grid gap-5 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4">
         {services.map((service, index) => (
           <li key={service.id}>
             <Reveal delay={index * 70} className="h-full">
