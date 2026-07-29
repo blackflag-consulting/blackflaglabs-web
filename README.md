@@ -53,9 +53,10 @@ To change the **contact email**, edit `site.contactEmail`. It is used in two
 places automatically: the contact form's `mailto:` link and the address shown
 below the form.
 
-To change the **social links**, edit `site.social.linkedin` and
-`site.social.github`. Both are placeholders and should be pointed at the real
-company profiles.
+To change the **social links**, edit `site.social`. Only GitHub is shown in the
+footer; adding another key there plus an entry in `socialLinks` in
+[src/components/Footer.tsx](src/components/Footer.tsx) is all a new profile
+needs.
 
 ## How the contact form works
 
