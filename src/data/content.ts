@@ -52,7 +52,7 @@ export const navItems: NavItem[] = [
 ]
 
 export const hero = {
-  eyebrow: 'Cloud, DevOps & OP Stack networks',
+  eyebrow: 'Cloud, DevOps & Ethereum networks',
   headline: 'Cloud Infrastructure & DevOps Engineering',
   subheadline:
     'We help businesses design, build and optimize secure, scalable cloud infrastructure across AWS, Google Cloud and Microsoft Azure.',
@@ -104,7 +104,7 @@ export const services: Service[] = [
   },
   {
     id: 'blockchain',
-    title: 'OP Stack Networks',
+    title: 'Ethereum Networks',
     description:
       'Deploy and operate complete Layer 2 rollup networks with high-availability sequencers, batchers and proposers.',
   },
@@ -146,7 +146,7 @@ export const techBadges: string[] = [
   'Linux',
   'Networking',
   'Cloud Security',
-  'OP Stack',
+  'Layer 2 Rollups',
   'Ethereum',
 ]
 
