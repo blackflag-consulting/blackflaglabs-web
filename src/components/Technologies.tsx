@@ -1,7 +1,6 @@
 import { platforms, techBadges, technologiesNote } from '../data/content'
 import { Reveal } from './Reveal'
 import { Section } from './Section'
-import { CloudMark } from './icons/CloudMarks'
 
 export function Technologies() {
   return (
@@ -15,14 +14,17 @@ export function Technologies() {
           <li key={platform.id}>
             <Reveal delay={index * 90} className="h-full">
               <article className="group border-line bg-surface hover:border-line-bright hover:bg-surface-hover flex h-full flex-col rounded-xl border p-7 transition-colors duration-300">
-                <span className="text-muted transition-colors duration-300 group-hover:text-white">
-                  <CloudMark id={platform.id} />
+                {/* The h3 carries the platform name, so the display
+                    abbreviation is decorative and hidden from screen
+                    readers to avoid announcing the brand twice. */}
+                <span
+                  aria-hidden="true"
+                  className="group-hover:text-accent-bright text-4xl font-semibold tracking-tight text-white/20 transition-colors duration-300"
+                >
+                  {platform.abbreviation}
                 </span>
                 <h3 className="mt-6 text-lg">{platform.name}</h3>
-                <p className="text-accent-bright mt-1.5 text-xs font-medium tracking-[0.18em] uppercase">
-                  {platform.abbreviation}
-                </p>
-                <p className="mt-4 text-sm leading-relaxed">
+                <p className="mt-3 text-sm leading-relaxed">
                   {platform.description}
                 </p>
               </article>
