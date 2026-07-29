@@ -40,7 +40,7 @@ src/
     Navbar.tsx  Hero.tsx  Services.tsx  Technologies.tsx
     About.tsx   Contact.tsx   Footer.tsx
     illustrations/            hand-authored SVG hero graphic and backdrop
-    icons/                    service, cloud platform, brand and social icons
+    icons/                    service, brand and social icons
 ```
 
 ## Editing content
