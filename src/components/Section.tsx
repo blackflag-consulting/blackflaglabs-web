@@ -1,5 +1,4 @@
 import type { ReactNode } from 'react'
-import { Reveal } from './Reveal'
 
 interface SectionProps {
   id: string
@@ -30,7 +29,7 @@ export function Section({
       className={`px-6 py-24 sm:py-32 ${className}`}
     >
       <div className="mx-auto max-w-6xl">
-        <Reveal className={centered ? 'text-center' : ''}>
+        <div className={centered ? 'text-center' : undefined}>
           {eyebrow && (
             <p className="text-accent mb-4 text-sm font-medium tracking-[0.2em] uppercase">
               {eyebrow}
@@ -51,7 +50,7 @@ export function Section({
               {description}
             </p>
           )}
-        </Reveal>
+        </div>
         <div className="mt-14 sm:mt-16">{children}</div>
       </div>
     </section>

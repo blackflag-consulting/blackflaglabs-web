@@ -1,7 +1,6 @@
 import { useState } from 'react'
 import type { ChangeEvent, FormEvent } from 'react'
 import { contact, site } from '../data/content'
-import { Reveal } from './Reveal'
 import { Section } from './Section'
 
 type FieldName = 'name' | 'company' | 'email' | 'message'
@@ -140,8 +139,7 @@ export function Contact() {
       centered
     >
       <div className="mx-auto max-w-2xl">
-        <Reveal>
-          <form onSubmit={handleSubmit} noValidate className="grid gap-5">
+        <form onSubmit={handleSubmit} noValidate className="grid gap-5">
             <div className="grid gap-5 sm:grid-cols-2">
               <Field
                 name="name"
@@ -191,20 +189,17 @@ export function Contact() {
             <p role="status" aria-live="polite" className="min-h-5 text-sm">
               {status}
             </p>
-          </form>
-        </Reveal>
+        </form>
 
-        <Reveal delay={80}>
-          <p className="border-line mt-10 border-t pt-8 text-center text-sm">
-            Email:{' '}
-            <a
-              href={`mailto:${site.contactEmail}`}
-              className="text-accent-bright rounded-sm font-medium hover:underline"
-            >
-              {site.contactEmail}
-            </a>
-          </p>
-        </Reveal>
+        <p className="border-line mt-10 border-t pt-8 text-center text-sm">
+          Email:{' '}
+          <a
+            href={`mailto:${site.contactEmail}`}
+            className="text-accent-bright rounded-sm font-medium hover:underline"
+          >
+            {site.contactEmail}
+          </a>
+        </p>
       </div>
     </Section>
   )
