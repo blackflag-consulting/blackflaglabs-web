@@ -10,8 +10,9 @@
   --color-muted: #5c6370;
   --color-muted-bright: #3f4654;
   --color-brand: #0a0b0f;
-  --color-accent: #2563eb;
-  --color-accent-bright: #3b82f6;
+  --color-brand-hover: #1c1f26;
+  --color-accent: #334155;
+  --color-accent-bright: #475569;
 
   --font-sans:
     'Inter Variable', ui-sans-serif, system-ui, -apple-system, sans-serif;
