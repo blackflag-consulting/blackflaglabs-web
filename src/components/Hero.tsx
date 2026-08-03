@@ -20,7 +20,7 @@ export function Hero() {
 
           <h1
             id="home-heading"
-            className="from-brand via-brand to-brand/55 mt-7 bg-gradient-to-br bg-clip-text text-4xl leading-[1.08] font-semibold text-transparent sm:text-5xl lg:text-6xl"
+            className="text-brand mt-7 text-4xl leading-[1.15] font-semibold sm:text-5xl lg:text-6xl"
           >
             {hero.headline}
           </h1>
