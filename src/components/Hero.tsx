@@ -32,7 +32,7 @@ export function Hero() {
           <div className="mt-10 flex flex-col gap-3 sm:flex-row sm:items-center">
             <a
               href={hero.primaryCta.href}
-              className="bg-accent hover:bg-accent-bright inline-flex items-center justify-center gap-2 rounded-lg px-6 py-3 text-sm font-medium text-white shadow-[0_0_32px_-12px_rgba(37,99,235,0.45)] transition-colors"
+              className="bg-brand hover:bg-brand-hover inline-flex items-center justify-center gap-2 rounded-lg px-6 py-3 text-sm font-medium text-white shadow-[0_0_32px_-12px_rgba(10,11,15,0.35)] transition-colors"
             >
               {hero.primaryCta.label}
               <svg
