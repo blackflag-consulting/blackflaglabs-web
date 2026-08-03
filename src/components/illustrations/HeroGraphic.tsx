@@ -61,26 +61,26 @@ export function HeroGraphic() {
     >
       <defs>
         <radialGradient id="hero-glow" cx="50%" cy="50%" r="50%">
-          <stop offset="0%" stopColor="#3b82f6" stopOpacity="0.35" />
-          <stop offset="55%" stopColor="#3b82f6" stopOpacity="0.08" />
-          <stop offset="100%" stopColor="#3b82f6" stopOpacity="0" />
+          <stop offset="0%" stopColor="#2563eb" stopOpacity="0.22" />
+          <stop offset="55%" stopColor="#2563eb" stopOpacity="0.06" />
+          <stop offset="100%" stopColor="#2563eb" stopOpacity="0" />
         </radialGradient>
 
         <linearGradient id="hero-plane" x1="0" y1="0" x2="0.6" y2="1">
-          <stop offset="0%" stopColor="#3b82f6" stopOpacity="0.16" />
-          <stop offset="100%" stopColor="#3b82f6" stopOpacity="0.02" />
+          <stop offset="0%" stopColor="#2563eb" stopOpacity="0.12" />
+          <stop offset="100%" stopColor="#2563eb" stopOpacity="0.03" />
         </linearGradient>
 
         <linearGradient id="hero-edge" x1="0" y1="0" x2="1" y2="1">
-          <stop offset="0%" stopColor="#60a5fa" stopOpacity="0.9" />
-          <stop offset="100%" stopColor="#3b82f6" stopOpacity="0.25" />
+          <stop offset="0%" stopColor="#3b82f6" stopOpacity="0.85" />
+          <stop offset="100%" stopColor="#2563eb" stopOpacity="0.3" />
         </linearGradient>
       </defs>
 
       <circle cx="260" cy="270" r="250" fill="url(#hero-glow)" />
 
       {/* Outer struts joining the left and right vertices of every plane. */}
-      <g stroke="#2a2e38" strokeWidth="1" strokeDasharray="4 6">
+      <g stroke="#c2c7d0" strokeWidth="1" strokeDasharray="4 6">
         <line
           x1={CENTER_X - HALF_WIDTH}
           y1={LAYERS[0]}
@@ -95,7 +95,7 @@ export function HeroGraphic() {
         />
       </g>
 
-      <g stroke="#3b82f6" strokeOpacity="0.4" strokeWidth="1.5">
+      <g stroke="#2563eb" strokeOpacity="0.35" strokeWidth="1.5">
         {struts.map((strut) => (
           <line
             key={`${strut.x}-${strut.y1}`}
@@ -116,7 +116,7 @@ export function HeroGraphic() {
             strokeWidth="1.5"
             strokeLinejoin="round"
           />
-          <g stroke="#3b82f6" strokeOpacity="0.22" strokeWidth="1">
+          <g stroke="#2563eb" strokeOpacity="0.2" strokeWidth="1">
             {gridLines(cy).map((d) => (
               <path key={d} d={d} />
             ))}
@@ -125,8 +125,8 @@ export function HeroGraphic() {
             cx={CENTER_X}
             cy={cy}
             r="3.5"
-            fill="#60a5fa"
-            fillOpacity="0.7"
+            fill="#3b82f6"
+            fillOpacity="0.75"
           />
         </g>
       ))}
@@ -138,8 +138,8 @@ export function HeroGraphic() {
             cx={node.x}
             cy={node.y}
             r="4.5"
-            fill="#0a0b0f"
-            stroke="#60a5fa"
+            fill="#ffffff"
+            stroke="#2563eb"
             strokeWidth="1.5"
             className="animate-pulse"
             style={{
