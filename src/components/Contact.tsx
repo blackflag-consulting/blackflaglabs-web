@@ -60,7 +60,7 @@ function Field({
     onChange: (event: ChangeEvent<HTMLInputElement | HTMLTextAreaElement>) =>
       onChange(event.target.value),
     className: `bg-surface text-brand placeholder:text-muted w-full rounded-lg border px-4 py-3 text-sm transition-colors ${
-      error ? 'border-red-500/70' : 'border-line focus:border-accent'
+      error ? 'border-red-700' : 'border-muted focus:border-accent'
     }`,
   }
 
