@@ -170,8 +170,7 @@
         transform: translateY(-1px);
       }
 
-      a.cta:focus-visible,
-      a.secondary:focus-visible {
+      a.cta:focus-visible {
         outline: 2px solid var(--accent);
         outline-offset: 3px;
       }
@@ -179,22 +178,6 @@
       a.cta svg {
         width: 1rem;
         height: 1rem;
-      }
-
-      a.secondary {
-        display: inline-block;
-        margin-top: 1.15rem;
-        color: var(--muted-bright);
-        font-size: 0.9rem;
-        font-weight: 500;
-        text-decoration: none;
-        transition: color 0.15s ease;
-      }
-
-      a.secondary:hover {
-        color: var(--brand);
-        text-decoration: underline;
-        text-underline-offset: 0.2em;
       }
 
       @keyframes sway {
@@ -231,8 +214,7 @@
         .flag,
         .watermark,
         main,
-        a.cta,
-        a.secondary {
+        a.cta {
           animation: none;
           transition: none;
           transform: none;
@@ -281,9 +263,6 @@
           <path d="M5 12h13M12.5 5.5 19 12l-6.5 6.5" />
         </svg>
       </a>
-      <div>
-        <a class="secondary" href="/#contact">Contact us</a>
-      </div>
     </main>
   </body>
 </html>
