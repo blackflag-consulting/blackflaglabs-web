@@ -113,3 +113,5 @@ two places:
 - Inter is self-hosted through `@fontsource-variable/inter` and split by script,
   so no request goes to a third-party font CDN.
 - There are no raster images: every graphic is an inline SVG.
+- Unknown paths are handled by the branded static
+  [public/404.html](public/404.html) page on GitHub Pages.

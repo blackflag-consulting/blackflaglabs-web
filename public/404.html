@@ -1,0 +1,289 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="robots" content="noindex" />
+    <meta name="theme-color" content="#f4f5f7" />
+    <meta name="color-scheme" content="light" />
+    <title>Page not found — Black Flag Labs</title>
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <style>
+      :root {
+        color-scheme: light;
+        --ink: #f4f5f7;
+        --brand: #0a0b0f;
+        --brand-hover: #334155;
+        --muted: #5c6370;
+        --muted-bright: #3f4654;
+        --accent: #334155;
+        --line: #c2c7d0;
+      }
+
+      * {
+        box-sizing: border-box;
+      }
+
+      body {
+        min-height: 100vh;
+        margin: 0;
+        display: grid;
+        place-items: center;
+        padding: 1.5rem;
+        overflow: hidden;
+        background-color: var(--ink);
+        color: var(--muted);
+        font-family:
+          ui-sans-serif,
+          system-ui,
+          -apple-system,
+          'Segoe UI',
+          sans-serif;
+        -webkit-font-smoothing: antialiased;
+      }
+
+      .backdrop {
+        position: fixed;
+        inset: 0;
+        pointer-events: none;
+        overflow: hidden;
+      }
+
+      .grid {
+        position: absolute;
+        inset: 0;
+        opacity: 0.45;
+        background-image:
+          linear-gradient(to right, var(--line) 1px, transparent 1px),
+          linear-gradient(to bottom, var(--line) 1px, transparent 1px);
+        background-size: 72px 72px;
+        mask-image: radial-gradient(
+          ellipse 75% 55% at 50% 40%,
+          #000 20%,
+          transparent 75%
+        );
+        -webkit-mask-image: radial-gradient(
+          ellipse 75% 55% at 50% 40%,
+          #000 20%,
+          transparent 75%
+        );
+      }
+
+      .glow {
+        position: absolute;
+        top: 10%;
+        left: 50%;
+        width: 36rem;
+        height: 36rem;
+        translate: -50% -30%;
+        border-radius: 50%;
+        background: color-mix(in oklab, var(--accent) 16%, transparent);
+        filter: blur(128px);
+      }
+
+      .watermark {
+        position: absolute;
+        inset: 0;
+        display: grid;
+        place-items: center;
+        margin: 0;
+        color: var(--brand);
+        font-size: clamp(10rem, 42vw, 22rem);
+        font-weight: 700;
+        letter-spacing: -0.08em;
+        line-height: 0.8;
+        opacity: 0.09;
+        user-select: none;
+        animation: drift 14s ease-in-out infinite alternate;
+      }
+
+      main {
+        position: relative;
+        width: min(100%, 34rem);
+        text-align: center;
+        animation: rise 0.7s ease-out both;
+      }
+
+      .flag {
+        display: inline-flex;
+        color: var(--brand);
+        margin-bottom: 1.75rem;
+        transform-origin: 30% 100%;
+        animation: sway 4.5s ease-in-out infinite;
+      }
+
+      .flag svg {
+        width: clamp(4.5rem, 14vw, 6.5rem);
+        height: auto;
+        filter: drop-shadow(0 18px 28px rgba(10, 11, 15, 0.12));
+      }
+
+      .brand {
+        margin: 0 0 1.5rem;
+        color: var(--brand);
+        font-size: clamp(1.35rem, 3.5vw, 1.75rem);
+        font-weight: 600;
+        letter-spacing: -0.03em;
+      }
+
+      h1 {
+        margin: 0 0 0.85rem;
+        color: var(--brand);
+        font-size: clamp(2.25rem, 7vw, 3.5rem);
+        font-weight: 600;
+        letter-spacing: -0.045em;
+        line-height: 1.05;
+        text-wrap: balance;
+      }
+
+      .lede {
+        margin: 0 auto 2.25rem;
+        max-width: 26rem;
+        color: var(--muted-bright);
+        font-size: 1.05rem;
+        line-height: 1.65;
+        text-wrap: pretty;
+      }
+
+      a.cta {
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        gap: 0.5rem;
+        border-radius: 0.5rem;
+        padding: 0.95rem 1.85rem;
+        background: var(--brand);
+        color: #fff;
+        font-size: 0.95rem;
+        font-weight: 500;
+        text-decoration: none;
+        box-shadow: 0 0 32px -12px rgba(10, 11, 15, 0.35);
+        transition:
+          background-color 0.15s ease,
+          box-shadow 0.15s ease,
+          transform 0.15s ease;
+      }
+
+      a.cta:hover {
+        background: var(--brand-hover);
+        box-shadow: 0 0 36px -10px rgba(51, 65, 85, 0.45);
+        transform: translateY(-1px);
+      }
+
+      a.cta:focus-visible,
+      a.secondary:focus-visible {
+        outline: 2px solid var(--accent);
+        outline-offset: 3px;
+      }
+
+      a.cta svg {
+        width: 1rem;
+        height: 1rem;
+      }
+
+      a.secondary {
+        display: inline-block;
+        margin-top: 1.15rem;
+        color: var(--muted-bright);
+        font-size: 0.9rem;
+        font-weight: 500;
+        text-decoration: none;
+        transition: color 0.15s ease;
+      }
+
+      a.secondary:hover {
+        color: var(--brand);
+        text-decoration: underline;
+        text-underline-offset: 0.2em;
+      }
+
+      @keyframes sway {
+        0%,
+        100% {
+          transform: rotate(-2.5deg);
+        }
+        50% {
+          transform: rotate(3deg);
+        }
+      }
+
+      @keyframes drift {
+        from {
+          transform: translateY(0.8rem);
+        }
+        to {
+          transform: translateY(-1.2rem);
+        }
+      }
+
+      @keyframes rise {
+        from {
+          opacity: 0;
+          transform: translateY(0.85rem);
+        }
+        to {
+          opacity: 1;
+          transform: translateY(0);
+        }
+      }
+
+      @media (prefers-reduced-motion: reduce) {
+        .flag,
+        .watermark,
+        main,
+        a.cta,
+        a.secondary {
+          animation: none;
+          transition: none;
+          transform: none;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <div class="backdrop" aria-hidden="true">
+      <div class="grid"></div>
+      <div class="glow"></div>
+      <p class="watermark">404</p>
+    </div>
+
+    <main>
+      <div class="flag" aria-hidden="true">
+        <svg viewBox="0 0 24 24" role="presentation">
+          <path
+            d="M5 2.5v19"
+            fill="none"
+            stroke="currentColor"
+            stroke-width="2"
+            stroke-linecap="round"
+          />
+          <path d="M6.5 3.5h11.8l-2.6 4 2.6 4H6.5Z" fill="currentColor" />
+        </svg>
+      </div>
+
+      <p class="brand">Black Flag Labs</p>
+      <h1>Off the map.</h1>
+      <p class="lede">
+        The route you’re looking for doesn’t exist anymore. Let’s get you back
+        on course.
+      </p>
+      <a class="cta" href="/">
+        Back to home
+        <svg
+          viewBox="0 0 24 24"
+          fill="none"
+          stroke="currentColor"
+          stroke-width="1.75"
+          stroke-linecap="round"
+          stroke-linejoin="round"
+          aria-hidden="true"
+        >
+          <path d="M5 12h13M12.5 5.5 19 12l-6.5 6.5" />
+        </svg>
+      </a>
+      <div>
+        <a class="secondary" href="/#contact">Contact us</a>
+      </div>
+    </main>
+  </body>
+</html>
