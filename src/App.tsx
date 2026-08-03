@@ -1,4 +1,3 @@
-import { useLayoutEffect } from 'react'
 import { About } from './components/About'
 import { Contact } from './components/Contact'
 import { Footer } from './components/Footer'
@@ -8,13 +7,6 @@ import { Services } from './components/Services'
 import { Technologies } from './components/Technologies'
 
 function App() {
-  // SPA content mounts after the browser's initial hash scroll, so restore it.
-  useLayoutEffect(() => {
-    const id = window.location.hash.replace(/^#/, '')
-    if (!id) return
-    document.getElementById(id)?.scrollIntoView()
-  }, [])
-
   return (
     <>
       <a
