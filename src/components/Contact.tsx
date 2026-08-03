@@ -59,8 +59,8 @@ function Field({
     'aria-describedby': error ? errorId : undefined,
     onChange: (event: ChangeEvent<HTMLInputElement | HTMLTextAreaElement>) =>
       onChange(event.target.value),
-    className: `bg-ink placeholder:text-muted/50 w-full rounded-lg border px-4 py-3 text-sm text-white transition-colors ${
-      error ? 'border-red-500/70' : 'border-line focus:border-accent'
+    className: `bg-surface text-brand placeholder:text-muted w-full rounded-lg border px-4 py-3 text-sm transition-colors ${
+      error ? 'border-red-700' : 'border-muted focus:border-accent'
     }`,
   }
 
@@ -68,7 +68,7 @@ function Field({
     <div>
       <label htmlFor={name} className="mb-2 block text-sm font-medium">
         {label}
-        {!required && <span className="text-muted/60"> (optional)</span>}
+        {!required && <span className="text-muted"> (optional)</span>}
       </label>
       {multiline ? (
         <textarea
@@ -80,7 +80,7 @@ function Field({
         <input {...shared} type={type} />
       )}
       {error && (
-        <p id={errorId} className="mt-1.5 text-xs text-red-400">
+        <p id={errorId} className="mt-1.5 text-xs text-red-700">
           {error}
         </p>
       )}
@@ -181,7 +181,7 @@ export function Contact() {
 
           <button
             type="submit"
-            className="bg-accent hover:bg-accent-bright mt-1 w-full rounded-lg px-6 py-3.5 text-sm font-medium text-white shadow-[0_0_40px_-12px_rgba(59,130,246,0.75)] transition-colors sm:w-auto sm:justify-self-start sm:px-8"
+            className="bg-brand hover:bg-brand-hover mt-1 w-full rounded-lg px-6 py-3.5 text-sm font-medium text-white shadow-[0_0_32px_-12px_rgba(10,11,15,0.35)] transition-colors hover:shadow-[0_0_36px_-10px_rgba(51,65,85,0.45)] sm:w-auto sm:justify-self-start sm:px-8"
           >
             {contact.submitLabel}
           </button>

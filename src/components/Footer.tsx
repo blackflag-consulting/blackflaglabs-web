@@ -12,17 +12,17 @@ const socialLinks = [
 
 export function Footer() {
   return (
-    <footer className="border-line border-t bg-black px-6 py-14">
+    <footer className="border-line bg-ink-elevated border-t px-6 py-14">
       <div className="mx-auto flex max-w-6xl flex-col gap-10 sm:flex-row sm:items-start sm:justify-between">
         <div>
-          <div className="flex items-center gap-2.5">
-            <BrandMark className="text-accent h-5 w-5" />
-            <span className="font-semibold tracking-tight text-white">
+          <div className="flex items-center gap-1.5">
+            <BrandMark className="text-brand h-5 w-5" />
+            <span className="text-brand font-semibold tracking-tight">
               {site.legalName}
             </span>
           </div>
           <p className="mt-3 text-sm">{site.tagline}</p>
-          <p className="text-muted/60 mt-6 text-xs">
+          <p className="text-muted mt-6 text-xs">
             &copy; {new Date().getFullYear()} {site.legalName}
           </p>
         </div>
@@ -34,7 +34,7 @@ export function Footer() {
                 href={href}
                 target="_blank"
                 rel="noopener noreferrer"
-                className="border-line hover:border-accent/50 inline-flex h-10 w-10 items-center justify-center rounded-lg border transition-colors hover:text-white"
+                className="border-line hover:border-accent/50 hover:text-brand inline-flex h-10 w-10 items-center justify-center rounded-lg border transition-colors"
               >
                 <span className="sr-only">{label}</span>
                 <Icon />

@@ -20,7 +20,7 @@ export function Hero() {
 
           <h1
             id="home-heading"
-            className="mt-7 bg-gradient-to-br from-white via-white to-white/55 bg-clip-text text-4xl leading-[1.08] font-semibold text-transparent sm:text-5xl lg:text-6xl"
+            className="text-brand mt-7 text-4xl leading-[1.15] font-semibold sm:text-5xl lg:text-6xl"
           >
             {hero.headline}
           </h1>
@@ -32,7 +32,7 @@ export function Hero() {
           <div className="mt-10 flex flex-col gap-3 sm:flex-row sm:items-center">
             <a
               href={hero.primaryCta.href}
-              className="bg-accent hover:bg-accent-bright inline-flex items-center justify-center gap-2 rounded-lg px-6 py-3 text-sm font-medium text-white shadow-[0_0_40px_-10px_rgba(59,130,246,0.75)] transition-colors"
+              className="bg-brand hover:bg-brand-hover inline-flex items-center justify-center gap-2 rounded-lg px-6 py-3 text-sm font-medium text-white shadow-[0_0_32px_-12px_rgba(10,11,15,0.35)] transition-colors hover:shadow-[0_0_36px_-10px_rgba(51,65,85,0.45)]"
             >
               {hero.primaryCta.label}
               <svg
@@ -51,7 +51,7 @@ export function Hero() {
             </a>
             <a
               href={hero.secondaryCta.href}
-              className="border-line hover:border-line-bright hover:bg-surface inline-flex items-center justify-center rounded-lg border bg-white/[0.02] px-6 py-3 text-sm font-medium text-white transition-colors"
+              className="border-line text-brand hover:border-brand hover:bg-ink-elevated inline-flex items-center justify-center rounded-lg border bg-surface/80 px-6 py-3 text-sm font-medium transition-colors"
             >
               {hero.secondaryCta.label}
             </a>

@@ -17,17 +17,17 @@ export function GridBackdrop({ glowX = '50%' }: GridBackdropProps) {
       className="pointer-events-none absolute inset-0 overflow-hidden"
     >
       <div
-        className="absolute inset-0 opacity-[0.07]"
+        className="absolute inset-0 opacity-[0.45]"
         style={{
           backgroundImage:
-            'linear-gradient(to right, white 1px, transparent 1px), linear-gradient(to bottom, white 1px, transparent 1px)',
+            'linear-gradient(to right, #c2c7d0 1px, transparent 1px), linear-gradient(to bottom, #c2c7d0 1px, transparent 1px)',
           backgroundSize: '72px 72px',
           maskImage: mask,
           WebkitMaskImage: mask,
         }}
       />
       <div
-        className="bg-accent/20 absolute -top-40 h-[32rem] w-[32rem] -translate-x-1/2 rounded-full blur-[128px]"
+        className="bg-accent/15 absolute -top-40 h-[32rem] w-[32rem] -translate-x-1/2 rounded-full blur-[128px]"
         style={{ left: glowX }}
       />
     </div>

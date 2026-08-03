@@ -44,11 +44,11 @@ export function Navbar() {
       <div className="mx-auto flex h-16 max-w-6xl items-center justify-between px-6">
         <a
           href="#home"
-          className="group flex items-center gap-2.5 rounded-sm"
+          className="group flex items-center gap-1.5 rounded-sm"
           onClick={() => setOpen(false)}
         >
-          <BrandMark className="text-accent h-5 w-5 transition-transform duration-300 group-hover:-translate-y-0.5" />
-          <span className="font-semibold tracking-tight text-white">
+          <BrandMark className="text-brand h-5 w-5 transition-transform duration-300 group-hover:-translate-y-0.5" />
+          <span className="text-brand font-semibold tracking-tight">
             {site.name}
           </span>
         </a>
@@ -59,7 +59,7 @@ export function Navbar() {
               <li key={item.href}>
                 <a
                   href={item.href}
-                  className="hover:text-accent-bright rounded-sm transition-colors"
+                  className="text-muted-bright hover:text-brand rounded-sm transition-colors"
                 >
                   {item.label}
                 </a>
@@ -73,7 +73,7 @@ export function Navbar() {
           aria-expanded={open}
           aria-controls={MOBILE_NAV_ID}
           onClick={() => setOpen((value) => !value)}
-          className="hover:border-line-bright border-line -mr-2 rounded-lg border p-2 text-white transition-colors md:hidden"
+          className="text-brand hover:border-line-bright border-line -mr-2 rounded-lg border p-2 transition-colors md:hidden"
         >
           <span className="sr-only">
             {open ? 'Close navigation menu' : 'Open navigation menu'}
@@ -109,7 +109,7 @@ export function Navbar() {
                 <a
                   href={item.href}
                   onClick={() => setOpen(false)}
-                  className="hover:text-accent-bright block rounded-sm py-3 text-base transition-colors"
+                  className="text-muted-bright hover:text-brand block rounded-sm py-3 text-base transition-colors"
                 >
                   {item.label}
                 </a>
