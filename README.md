@@ -112,4 +112,45 @@ two places:
   and announces submission status through a `role="status"` live region.
 - Inter is self-hosted through `@fontsource-variable/inter` and split by script,
   so no request goes to a third-party font CDN.
-- There are no raster images: every graphic is an inline SVG.
+- Page graphics are inline SVG; raster assets are limited to social previews and
+  install/touch icons, so they are not part of the normal page payload.
+
+## Production checklist
+
+The repository ships the origin-controlled production files: `robots.txt`,
+`sitemap.xml`, `.well-known/security.txt`, a custom `404.html`, favicon/app
+icons, a web app manifest and Open Graph/Twitter metadata.
+
+The remaining settings belong at the Cloudflare edge because GitHub Pages does
+not expose response-header or protocol configuration:
+
+1. Proxy the apex DNS record through Cloudflare and keep **Always Use HTTPS**
+   enabled.
+2. Under **Speed → Settings → Protocol Optimization**, enable **HTTP/3**.
+3. Under **Speed → Settings → Content Optimization**, enable **Early Hints**.
+4. Keep Cloudflare compression enabled. Its default chooses the best supported
+   encoding for the plan and browser; a Compression Rule can explicitly prefer
+   Zstandard, Brotli and then Gzip if needed.
+5. Under **SSL/TLS → Edge Certificates**, enable HSTS only after confirming the
+   apex and every included subdomain work permanently over HTTPS. Start with a
+   short max age; do not enable `includeSubDomains` or preload until every
+   subdomain is covered.
+6. Add a response-header Transform Rule for all requests with:
+
+   ```text
+   Content-Security-Policy: default-src 'self'; base-uri 'self'; connect-src 'self'; font-src 'self'; form-action 'self'; frame-ancestors 'none'; img-src 'self' data:; object-src 'none'; script-src 'self' 'sha256-so+RvPWvywRBqpzG7JbKvMgcrlEicSm8vo0GDDGCSXs='; style-src 'self'; upgrade-insecure-requests
+   Permissions-Policy: accelerometer=(), autoplay=(), camera=(), geolocation=(), gyroscope=(), magnetometer=(), microphone=(), payment=(), usb=()
+   Referrer-Policy: strict-origin-when-cross-origin
+   X-Content-Type-Options: nosniff
+   X-Frame-Options: DENY
+   ```
+
+   Test the CSP as `Content-Security-Policy-Report-Only` first. Its hash permits
+   the inline Organization JSON-LD in `index.html`; regenerate the hash after
+   editing that block. If analytics is added, its script and collection origins
+   must also be added to the CSP.
+
+For search indexing, verify `blackflaglabs.net` in Google Search Console using
+a DNS TXT record and submit `https://blackflaglabs.net/sitemap.xml`. Analytics
+is intentionally not included until a provider and site/property ID are chosen;
+adding tracking also requires an explicit privacy/cookie decision.

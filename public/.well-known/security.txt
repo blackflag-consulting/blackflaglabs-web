@@ -1,0 +1,4 @@
+Contact: mailto:blackflagslabs@gmail.com
+Expires: 2027-07-31T23:59:59Z
+Preferred-Languages: en
+Canonical: https://blackflaglabs.net/.well-known/security.txt
