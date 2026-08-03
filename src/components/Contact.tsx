@@ -59,7 +59,7 @@ function Field({
     'aria-describedby': error ? errorId : undefined,
     onChange: (event: ChangeEvent<HTMLInputElement | HTMLTextAreaElement>) =>
       onChange(event.target.value),
-    className: `bg-surface text-brand placeholder:text-muted/50 w-full rounded-lg border px-4 py-3 text-sm transition-colors ${
+    className: `bg-surface text-brand placeholder:text-muted w-full rounded-lg border px-4 py-3 text-sm transition-colors ${
       error ? 'border-red-500/70' : 'border-line focus:border-accent'
     }`,
   }
@@ -68,7 +68,7 @@ function Field({
     <div>
       <label htmlFor={name} className="mb-2 block text-sm font-medium">
         {label}
-        {!required && <span className="text-muted/60"> (optional)</span>}
+        {!required && <span className="text-muted"> (optional)</span>}
       </label>
       {multiline ? (
         <textarea
@@ -80,7 +80,7 @@ function Field({
         <input {...shared} type={type} />
       )}
       {error && (
-        <p id={errorId} className="mt-1.5 text-xs text-red-600">
+        <p id={errorId} className="mt-1.5 text-xs text-red-700">
           {error}
         </p>
       )}

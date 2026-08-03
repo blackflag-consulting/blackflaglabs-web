@@ -22,7 +22,7 @@ export function Footer() {
             </span>
           </div>
           <p className="mt-3 text-sm">{site.tagline}</p>
-          <p className="text-muted/60 mt-6 text-xs">
+          <p className="text-muted mt-6 text-xs">
             &copy; {new Date().getFullYear()} {site.legalName}
           </p>
         </div>
