@@ -95,25 +95,14 @@ loads env files, so it cannot be picked up automatically):
 
 Neither is a secret; both are inlined into the built output and committed.
 
-### Switching to the blackflaglabs.com custom domain
+### Custom domain (blackflaglabs.net)
 
-1. In [.env](.env), set:
+The site is published at **blackflaglabs.net**. Domain configuration lives in
+two places:
 
-   ```
-   VITE_BASE_PATH=/
-   VITE_SITE_URL=https://blackflaglabs.com/
-   ```
-
-2. Add a `public/CNAME` file containing only `blackflaglabs.com`.
-3. Point DNS at GitHub Pages: `ALL`/`ANAME`/`ALIAS` or four `A` records for the
-   apex domain, plus a `CNAME` for `www` pointing at
-   `blackflag-consulting.github.io`.
-4. In **Settings → Pages**, enter the custom domain and enable
-   **Enforce HTTPS** once the certificate has been issued.
-
-Note that `public/robots.txt` is only honoured by crawlers when served from a
-domain root, so it takes effect after this switch rather than on the default
-project URL.
+- [.env](.env) — `VITE_BASE_PATH=/` and `VITE_SITE_URL=https://blackflaglabs.net/`
+- [public/CNAME](public/CNAME) — contains only `blackflaglabs.net` (no file
+  extension; GitHub Pages requires this exact filename)
 
 ## Accessibility and performance notes
 
@@ -124,12 +113,3 @@ project URL.
 - Inter is self-hosted through `@fontsource-variable/inter` and split by script,
   so no request goes to a third-party font CDN.
 - There are no raster images: every graphic is an inline SVG.
-
-## Possible follow-ups
-
-- Add an Open Graph image. `og:image` is deliberately omitted rather than
-  pointing at a file that does not exist; once a 1200x630 PNG is added to
-  `public/`, reference it as `%VITE_SITE_URL%og-image.png` and switch
-  `twitter:card` to `summary_large_image`.
-- Add a branch protection rule on `main` requiring the CI check to pass, which
-  turns the pull request gate from advisory into blocking.
