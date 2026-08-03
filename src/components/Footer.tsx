@@ -16,7 +16,7 @@ export function Footer() {
       <div className="mx-auto flex max-w-6xl flex-col gap-10 sm:flex-row sm:items-start sm:justify-between">
         <div>
           <div className="flex items-center gap-2.5">
-            <BrandMark className="text-accent h-5 w-5" />
+            <BrandMark className="text-brand h-5 w-5" />
             <span className="font-semibold tracking-tight text-white">
               {site.legalName}
             </span>

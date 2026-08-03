@@ -47,7 +47,7 @@ export function Navbar() {
           className="group flex items-center gap-2.5 rounded-sm"
           onClick={() => setOpen(false)}
         >
-          <BrandMark className="text-accent h-5 w-5 transition-transform duration-300 group-hover:-translate-y-0.5" />
+          <BrandMark className="text-brand h-5 w-5 transition-transform duration-300 group-hover:-translate-y-0.5" />
           <span className="font-semibold tracking-tight text-white">
             {site.name}
           </span>
