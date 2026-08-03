@@ -59,7 +59,7 @@ function Field({
     'aria-describedby': error ? errorId : undefined,
     onChange: (event: ChangeEvent<HTMLInputElement | HTMLTextAreaElement>) =>
       onChange(event.target.value),
-    className: `bg-ink placeholder:text-muted/50 w-full rounded-lg border px-4 py-3 text-sm text-white transition-colors ${
+    className: `bg-surface text-brand placeholder:text-muted/50 w-full rounded-lg border px-4 py-3 text-sm transition-colors ${
       error ? 'border-red-500/70' : 'border-line focus:border-accent'
     }`,
   }
@@ -80,7 +80,7 @@ function Field({
         <input {...shared} type={type} />
       )}
       {error && (
-        <p id={errorId} className="mt-1.5 text-xs text-red-400">
+        <p id={errorId} className="mt-1.5 text-xs text-red-600">
           {error}
         </p>
       )}
@@ -181,7 +181,7 @@ export function Contact() {
 
           <button
             type="submit"
-            className="bg-accent hover:bg-accent-bright mt-1 w-full rounded-lg px-6 py-3.5 text-sm font-medium text-white shadow-[0_0_40px_-12px_rgba(59,130,246,0.75)] transition-colors sm:w-auto sm:justify-self-start sm:px-8"
+            className="bg-accent hover:bg-accent-bright mt-1 w-full rounded-lg px-6 py-3.5 text-sm font-medium text-white shadow-[0_0_32px_-12px_rgba(37,99,235,0.45)] transition-colors sm:w-auto sm:justify-self-start sm:px-8"
           >
             {contact.submitLabel}
           </button>

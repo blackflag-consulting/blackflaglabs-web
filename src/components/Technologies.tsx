@@ -17,7 +17,7 @@ export function Technologies() {
                   readers to avoid announcing the brand twice. */}
               <span
                 aria-hidden="true"
-                className="group-hover:text-accent-bright text-4xl font-semibold tracking-tight text-white/20 transition-colors duration-300"
+                className="text-brand/15 group-hover:text-accent-bright text-4xl font-semibold tracking-tight transition-colors duration-300"
               >
                 {platform.abbreviation}
               </span>
@@ -37,7 +37,7 @@ export function Technologies() {
       <ul className="mt-8 flex flex-wrap justify-center gap-2.5">
         {techBadges.map((badge) => (
           <li key={badge}>
-            <span className="border-line bg-surface/70 text-muted-bright hover:border-accent/40 inline-flex rounded-full border px-3.5 py-1.5 text-sm transition-colors duration-300 hover:text-white">
+            <span className="border-line bg-surface/70 text-muted-bright hover:border-accent/40 hover:text-brand inline-flex rounded-full border px-3.5 py-1.5 text-sm transition-colors duration-300">
               {badge}
             </span>
           </li>

@@ -48,7 +48,7 @@ export function Navbar() {
           onClick={() => setOpen(false)}
         >
           <BrandMark className="text-brand h-5 w-5 transition-transform duration-300 group-hover:-translate-y-0.5" />
-          <span className="font-semibold tracking-tight text-white">
+          <span className="text-brand font-semibold tracking-tight">
             {site.name}
           </span>
         </a>
@@ -73,7 +73,7 @@ export function Navbar() {
           aria-expanded={open}
           aria-controls={MOBILE_NAV_ID}
           onClick={() => setOpen((value) => !value)}
-          className="hover:border-line-bright border-line -mr-2 rounded-lg border p-2 text-white transition-colors md:hidden"
+          className="text-brand hover:border-line-bright border-line -mr-2 rounded-lg border p-2 transition-colors md:hidden"
         >
           <span className="sr-only">
             {open ? 'Close navigation menu' : 'Open navigation menu'}
