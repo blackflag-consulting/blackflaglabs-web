@@ -181,7 +181,7 @@ export function Contact() {
 
           <button
             type="submit"
-            className="bg-brand hover:bg-brand-hover mt-1 w-full rounded-lg px-6 py-3.5 text-sm font-medium text-white shadow-[0_0_32px_-12px_rgba(10,11,15,0.35)] transition-colors sm:w-auto sm:justify-self-start sm:px-8"
+            className="bg-brand hover:bg-brand-hover mt-1 w-full rounded-lg px-6 py-3.5 text-sm font-medium text-white shadow-[0_0_32px_-12px_rgba(10,11,15,0.35)] transition-colors hover:shadow-[0_0_36px_-10px_rgba(51,65,85,0.45)] sm:w-auto sm:justify-self-start sm:px-8"
           >
             {contact.submitLabel}
           </button>
