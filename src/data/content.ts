@@ -38,7 +38,7 @@ export const site = {
   tagline: 'Cloud Infrastructure Consulting',
   description:
     'Black Flag Labs S.L. helps businesses design, build and optimize secure, scalable cloud infrastructure across AWS, Google Cloud and Microsoft Azure.',
-  contactEmail: 'blackflagslabs@gmail.com',
+  contactEmail: 'contact@blackflaglabs.net',
   social: {
     github: 'https://github.com/blackflag-consulting',
   },
